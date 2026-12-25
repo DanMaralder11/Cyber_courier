@@ -1,0 +1,23 @@
+SCREEN_WIDTH = 1024
+SCREEN_HEIGHT = 768
+
+PLAYER_BASE_SPEED = 300.0        
+TURBO_MULTIPLIER = 1.8          
+TURBO_ENERGY_COST = 30           
+TURBO_DURATION = 1.5             
+INVULNERABILITY_DURATION = 1.5   
+
+MAX_HEALTH = 3
+MAX_ENERGY = 100
+
+# Константы для экранов и доставки (Софья Иванова)
+WINDOW_TITLE = "Кибер-курьер"
+SAVE_FILE_PATH = "save_data.json"
+
+TARGET_DELIVERIES = 20
+DELIVERY_SCORE = 100
+COMBO_DELIVERY_SCORE = 200  # Для ADD-03 (доставка < 10 сек)
+COMBO_TIME_LIMIT = 10.0
+
+SAFE_SPAWN_DISTANCE = 150.0
+SPAWN_MARGIN = 60
